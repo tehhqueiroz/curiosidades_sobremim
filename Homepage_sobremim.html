@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stevan Queiroz</title>
+  <style>
+    :root{
+      --bg:#f5f7fa; 
+      --card:#ffffff; 
+      --text:#2b2f36; 
+      --muted:#6b7280; 
+      --brand:#1f6feb; 
+      --brand-2:#0ea5e9;
+      --border:#e5e7eb;
+      --success:#16a34a;
+    }
+
+    *{
+        box-sizing:border-box;
+    }
+    body{
+      margin:0; 
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial; 
+      color:var(--text); 
+      background:var(--bg);
+    }
+
+    .container{
+      max-width:980px; 
+      margin:24px auto; 
+      padding:16px; 
+      background:var(--card); 
+      border-radius:16px; 
+      box-shadow:0 8px 30px rgba(0,0,0,.06);
+    }
+
+    header.titulo{
+      display:grid; 
+      grid-template-columns:80px 1fr; 
+      gap:16px; 
+      align-items:center; 
+      padding:8px 4px 12px; 
+      border-bottom:1px solid var(--border);
+    }
+    header.titulo img{
+      width:80px; 
+      height:80px; 
+      object-fit:cover; 
+      border-radius:18px; 
+      background:#e2e8f0;
+    }
+    header.titulo h1{ 
+        margin:0; 
+        font-size:1.4rem; 
+    }
+    header.titulo p{ 
+        margin:0; 
+        color:var(--muted); 
+        font-weight:600; 
+    }
+
+    main{ 
+        display:grid; 
+        grid-template-columns:1fr; 
+        gap:18px; 
+        margin-top:12px; 
+    }
+
+ 
+    h2{
+        font-size:1.05rem; 
+        margin:14px 0 6px
+    }
+    h2::before{ 
+        content:"Novo "; 
+        display:inline-block; 
+        font-size:.8rem; 
+        font-weight:700; 
+        color:#fff; 
+        background:var(--brand); 
+        padding:2px 8px; 
+        border-radius:999px; 
+        margin-right:8px; 
+    }
+
+
+    section p:first-of-type{ 
+        font-size:1.02rem; 
+    }
+
+
+    div p{ 
+        line-height:1.6; 
+    }
+
+    .texto{ 
+        olumn-gap:24px; 
+    }
+
+    .card{ 
+        background:#f8fafc; 
+        border:1px solid var(--border); 
+        border-radius:12px; 
+        padding:14px; 
+    }
+
+    /* Formulário */
+    .formulario form{ 
+        display:grid; 
+        gap:10px; 
+        max-width:650px; 
+    }
+    .formulario label{ 
+        font-weight:600; 
+    }
+    .formulario input{ 
+        width:100%; 
+        padding:10px 12px; 
+        border:1px solid var(--border); 
+        border-radius:10px; 
+        background:#fff; 
+    }
+    .actions{ 
+        display:flex; 
+        gap:10px; 
+    }
+
+    form button:first-child{ 
+        background:var(--brand); 
+        color:#fff; 
+    }
+
+   
+    button{ 
+        padding:10px 16px; 
+        border-radius:10px; 
+        border:1px solid var(--border); 
+        background:#eef2ff; 
+        color:#1e293b; 
+        ursor:pointer; 
+        transition:.2s; 
+        font-weight:600; 
+    }
+    button:hover{ 
+        background:#1e293b; 
+        color:#fff; 
+    }
+
+   
+    a{ 
+        color:var(--brand); 
+        text-decoration:none; 
+    }
+
+    a:hover{ 
+        color:var(--brand-2); 
+        text-decoration:underline; 
+    }
+
+    
+    .galeria{ 
+        display:flex; 
+        gap:10px; 
+        margin-top:6px; 
+    }
+
+    .galeria img{ 
+        border:3px solid #d1d5db; 
+        border-radius:10px; 
+        width:56px; 
+        height:56px; 
+        object-fit:cover; 
+    }
+
+    ul#lista-musicas > li{ 
+        padding:4px 8px; 
+        background:#eef2f7; 
+        border:1px solid var(--border); 
+        border-radius:8px; 
+        display:inline-block; 
+        margin:4px 6px 0 0; 
+    }
+
+    footer{ 
+        margin-top:12px; 
+        color:var(--muted); 
+        font-size:.9rem; 
+    }
+
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="titulo">
+      <div>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.TjDt8CGa409-WreJPLettQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="foto do usuário" />
+      </div>
+      <div>
+        <h1>Stevan Queiroz</h1>
+        <p>03/1994</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="texto card">
+        <h2>Sobre mim</h2>
+        <p>Eu sou uma pessoa movida por curiosidade e paixão por aprender. Gosto de mergulhar em tecnologia, programação e tudo que envolva criar ou melhorar algo — desde um site até uma ideia que surge do nada. Sempre busco novos desafios, porque ficar parado me entedia rápido.</p>
+
+        <h2>Hobbies</h2>
+        <p>No meu dia a dia, a academia é ponto de equilíbrio — é onde coloco a energia pra fora e mantenho a mente em ordem. Mas a verdade é que eu gosto de tudo um pouco e já tive várias fases: calistenia, lutas, aulas de música, guitarra, canto, hip hop, forró, ginástica artística… já experimentei de tudo e estou sempre em busca de aprender algo novo e inovar. Além disso, adoro estudar, escrever, criar conteúdos e brincar com design digital. Tenho também uma conexão muito forte com os animais: convivo com vários cachorros e gatos, cada um com sua própria personalidade, e eles são parte essencial da minha rotina.</p>
+
+        <div class="galeria" aria-label="algumas fotos">
+          <img src="https://i.ytimg.com/vi/YT4NI8SGmwo/maxresdefault.jpg" alt="avatar 1" />
+          <img src="https://tse2.mm.bing.net/th/id/OIP.qrMi8QNYBLt90CyYfnFiOAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="avatar 2" />
+        </div>
+
+        <h2>Estilos musicais</h2>
+        <p>Minha playlist é bem variada: curto músicas que me tragam energia ou que tenham letras que mexam comigo. Vai de rock alternativo a pop, e dependendo do humor posso até me surpreender com estilos diferentes.</p>
+        <ul id="lista-musicas">
+          <li>Rock alternativo</li>
+          <li>Pop</li>
+          <li>Hip hop</li>
+          <li>Forró</li>
+        </ul>
+        <p>Mais sobre mim no <br><a href="https://www.instagram.com/tehhqueiroz/">meu perfil do instagram</a><br>
+            <a href="www.linkedin.com/in/stevan-queiroz-bezerra">meu perfil do linkedin</a>.</p>
+            <a href="https://github.com/tehhqueiroz">meu perfil do GitHub</a>.</p>
+      </section>
+
+      <section class="formulario card">
+        <h2>Agora me conta sobre você!</h2>
+        <p>Preencha os campos e clique em <strong>Salvar</strong>.</p>
+        <form>
+          <label for="hobbies">Seus hobbies:</label>
+          <input type="text" id="hobbies" name="hobbies" placeholder="Conte aqui um pouco do que gosta de fazer" required />
+
+          <label for="musicas">Estilos musicais:</label>
+          <input type="text" id="musicas" name="musicas" placeholder="Conte aqui um pouco do que gosta de ouvir" required />
+
+          <label for="futebol">Sua opinião sobre futebol:</label>
+          <input type="text" id="futebol" name="futebol" placeholder="Conte aqui um pouco sobre o que acha do futebol" required />
+
+          <div class="actions">
+            <button type="submit">Salvar</button>
+            <button type="reset">limpar</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+        Página sobre Stevan Queiroz - 2025
+    </footer>
+  </div>
+</body>
+</html>
